@@ -8,6 +8,9 @@ package matrices_ordenacion2d;
  *
  * @author NATHALIA BARREIRO
  */
+
+//Programa 1: Búsqueda en Arreglo Multidimensional
+
 public class Programa1_Busqueda2D{public static int[] buscarValor(int[][] matriz, int valor) {
         for (int i = 0; i < matriz.length; i++) {
             for (int j = 0; j < matriz[i].length; j++) {

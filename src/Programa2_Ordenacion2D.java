@@ -7,6 +7,9 @@
  *
  * @author NATHALIA BARREIRO
  */
+
+//Programa 2: Ordenación de Arreglo Multidimensional
+
 import java.util.Arrays;
 public class Programa2_Ordenacion2D {
      public static void ordenarFila(int[][] matriz, int fila) {
@@ -26,7 +29,7 @@ public class Programa2_Ordenacion2D {
     }
     /**
      * @param args the command line arguments
-     */
+     */   
     public static void main(String[] args) {
         int[][] matriz = {
             {34, 12, 25},
